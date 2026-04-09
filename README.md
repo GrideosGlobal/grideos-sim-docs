@@ -18,9 +18,9 @@ Technical documentation for the Grideōs interactive simulation suite. 12 live d
 
 | Simulation | Description | Link |
 |-----------|-------------|------|
-| Edge Judge Detection | Full detection flow: biological signal capture, PHYSICS_FAIL, economic attrition, session isolation, ZK broadcast | [Launch](https://sim.grideos.com/sim/edge-judge) |
+| Edge Judge Detection | Full detection flow: WebAuthn attestation, Groth16 proof verification, Cryptographic Guillotine, session isolation, ZK broadcast | [Launch](https://sim.grideos.com/sim/edge-judge) |
 | Hardware Breach Detection | LiDAR/ToF scanning, breach detection, IMU safety kill switch, IEC 60825-1 compliance | [Launch](https://sim.grideos.com/sim/spatial-node) |
-| 5-Layer Verification | Physical presence, biological signal, session isolation, ZK proofs, integrated verdict | [Launch](https://sim.grideos.com/sim/integrated) |
+| 5-Layer Verification | Hardware attestation, WebAuthn challenge, session isolation, ZK proofs, integrated verdict | [Launch](https://sim.grideos.com/sim/integrated) |
 | Hospitality Scenario | Edge Judge protecting guest reservation systems with economic attrition | [Launch](https://sim.grideos.com/sim/hospitality) |
 | Construction Safety | Exclusion zone enforcement, equipment kill switch, OSHA 1926 compliance | [Launch](https://sim.grideos.com/sim/construction) |
 
